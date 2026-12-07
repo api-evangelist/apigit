@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-APIGit is a Git-native platform for full lifecycle API development that combines version control, API design, documentation generation, governance, testing, and dynamic mock servers in a single integrated environment. Teams can build, publish, share, and secure APIs through Git-based workflows.
+APIGit is a Git-native API platform. OpenAPI, AsyncAPI and GraphQL files and Markdown guides live in a hosted Git repository, with a visual editor, lint rules in pull requests, published documentation sites, mock servers, a CLI and MCP endpoints. It runs as a cloud service in the United States (app.apigit.com) or Europe (app.eu.apigit.com), or self-hosted as APIGit On-Premise.
 
-**Areas:** API Design · API Lifecycle · Developer Tools · Documentation · Git · Governance · Mocking · Platform · Testing
+**Areas:** API Design · API Lifecycle · Developer Tools · Documentation · Version Control · Governance · Mocking · Platform
 
 ## APIGit on APIs.io
 
@@ -76,32 +76,39 @@ Everything profiled for APIGit is published on APIs.io rather than in this repos
 
 - [APIGit Mocks API](https://apis.io/apis/apigit/apigit-mocks-api/) — Manage dynamic mock servers.
 - [APIGit Repositories API](https://apis.io/apis/apigit/apigit-repositories-api/) — Manage API Git repositories.
-- [APIGit Tests API](https://apis.io/apis/apigit/apigit-tests-api/) — Manage API tests.
 - [APIGit APIs API](https://apis.io/apis/apigit/apigit-apis-api/) — Manage API definitions and designs.
+- [APIGit Tests API](https://apis.io/apis/apigit/apigit-tests-api/) — Manage API tests.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Apigit Webhooks](https://apis.io/asyncapis/apigit/apigit-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Apigit Agentic Access](https://apis.io/agentic-access/apigit/apigit-agentic-access/)
+- [APIGit Agentic Access](https://apis.io/agentic-access/apigit/apigit-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (3)
 
 The data models the API reads and writes.
 
 - [MockServer](https://apis.io/schemas/apigit/apigit-mock-server/)
 - [Repository](https://apis.io/schemas/apigit/apigit-repository/)
+- [TestList](https://apis.io/schemas/apigit/apigit-test-list/)
 
 #### JSON Structure (2)
 
 Data models expressed in JSON Structure.
 
-- [Apigit Mock Server Structure](https://apis.io/json-structure/apigit/apigit-mock-server-structure/)
-- [Apigit Repository Structure](https://apis.io/json-structure/apigit/apigit-repository-structure/)
+- [APIGit Mock Server Structure](https://apis.io/json-structure/apigit/apigit-mock-server-structure/)
+- [APIGit Repository Structure](https://apis.io/json-structure/apigit/apigit-repository-structure/)
 
 #### JSON-LD (1)
 
@@ -119,8 +126,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Apigit Mock Server Example](https://apis.io/examples/apigit/apigit-mock-server-example/)
-- [Apigit Repository Example](https://apis.io/examples/apigit/apigit-repository-example/)
+- [APIGit Mock Server Example](https://apis.io/examples/apigit/apigit-mock-server-example/)
+- [APIGit Repository Example](https://apis.io/examples/apigit/apigit-repository-example/)
 
 #### Collections (4)
 
@@ -131,37 +138,38 @@ Postman and Open Collection request collections.
 - [APIGit APIs Repositories API](https://apis.io/collections/apigit/open-apigit-repositories-api/)
 - [APIGit APIs Tests API](https://apis.io/collections/apigit/open-apigit-tests-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [APIGit — jsonschema rules](https://apis.io/rules/apigit/apigit-jsonschema-spectral-rules/)
+- [APIGit API Rules](https://apis.io/rules/apigit/apigit-rules/)
 - [APIGit API Rules](https://apis.io/rules/apigit/apigit-spectral-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Apigit Authentication](https://apis.io/security/apigit/apigit-authentication/)
-- [Apigit Domain Security](https://apis.io/security/apigit/apigit-domain-security/)
+- [APIGit Authentication](https://apis.io/security/apigit/apigit-authentication/)
+- [APIGit Domain Security](https://apis.io/security/apigit/apigit-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Apigit Plans Pricing](https://apis.io/plans/apigit/apigit-plans-pricing/)
+- [APIGit Plans Pricing](https://apis.io/plans/apigit/apigit-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Apigit Rate Limits](https://apis.io/rate-limits/apigit/apigit-rate-limits/)
+- [APIGit Rate Limits](https://apis.io/rate-limits/apigit/apigit-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Apigit Finops](https://apis.io/finops/apigit/apigit-finops/)
+- [APIGit Finops](https://apis.io/finops/apigit/apigit-finops/)
 
 ## Where to find this API
 
@@ -169,13 +177,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://apigit.com/)
 - [Documentation](https://apigit.com/doc)
+- [Getting started](https://apigit.com/doc/get-started)
 - [Pricing](https://apigit.com/pricing)
+- [Changelog](https://apigit.com/changelog)
 - [Blog](https://apigit.com/blog)
+- [Security](https://apigit.com/doc/on-premise/security)
+- [Terms of service](https://apigit.com/legal/terms)
+- [Privacy policy](https://apigit.com/legal/privacy)
 - [GitHub](https://github.com/apigitlabs)
 
 ## API Evangelist rating
 
-**Kin Score 24.4** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 24.4** — emerging · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -186,7 +199,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 23.8 |
 | Access clarity | 18.4 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 25.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -209,6 +222,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
